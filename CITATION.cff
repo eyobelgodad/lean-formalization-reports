@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these reports, please cite the relevant report and its archival release."
+type: collection
+title: "Lean Formalization Reports"
+authors:
+  - family-names: Godad
+    given-names: Eyobel
+    affiliation: "Department of Mathematics, Addis Ababa University"
+    email: "eyobelgodad@gmail.com"
+date-released: 2026-11-30
+repository-code: "https://github.com/eyobelgodad/lean-formalization-reports"
+license: "CC-BY-4.0"
